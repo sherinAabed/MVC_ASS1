@@ -1,0 +1,21 @@
+﻿<!DOCTYPE html>
+    <html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+    <h1> ALL Category</h1>
+
+    @foreach (var item in Model)
+    {
+        <h2>@item.name </h2>
+       <a href="/Categories/Details/@item.id"> Details</a>
+        <a href="/Categories/Delete/@item.id">Delete</a>
+
+    }
+    <hr />
+
+    <a href="/Categories/Create">Create New Category</a>
+    <hr />
+</body>
+    </html>
